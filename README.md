@@ -2,6 +2,8 @@
 
 Frontend Next.js da plataforma **synthesis**, conectado à API Django Ninja Extra.
 
+Para instruções de uso por perfil, consulte o [manual do usuário](MANUAL_DO_USUARIO.md).
+
 ## Executar localmente
 
 ```bash
